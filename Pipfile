@@ -9,6 +9,9 @@ pydantic = "*"
 google-genai = "*"
 python-dotenv = "*"
 tavily-python = "*"
+langchain = "*"
+langchain-google-vertexai = "*"
+openai = "*"
 
 [dev-packages]
 
