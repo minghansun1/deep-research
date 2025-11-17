@@ -8,16 +8,16 @@ class QueryState(TypedDict):
 
 class PlanningState(TypedDict):
     query: str
+    verification_message: str
     brief: str
     steps: list[str]
-    notes: list[str]
 
 
 class SupervisorState(TypedDict):
     brief: str
     steps: list[str]
     curr_step: int
-    notes: list[str]
+    step_notes: list[str]
     summarized_notes: list[str]
 
 
@@ -27,13 +27,5 @@ class SearchState(TypedDict):
     context: dict[str, str]
 
 
-class DeepResearchState(TypedDict):
-    query: str
-    results: list[str]
-    context: dict[str, str]
-    source_urls: list[str]
-
-
-class SummaryState(TypedDict):
-    compressed_results: str
-    raw_results: list[str, add]
+class ReportGenerationState(TypedDict):
+    final_report: str

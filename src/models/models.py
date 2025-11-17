@@ -12,3 +12,8 @@ class ClarificationModel(BaseModel):
 class PlanningModel(BaseModel):
     steps: list[str]
     brief: str
+
+
+class SearchEvaluationModel(BaseModel):
+    is_sufficient: bool
+    rating: int
