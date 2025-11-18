@@ -14,6 +14,7 @@ from langgraph.graph import END
 from langchain_core.messages import HumanMessage
 
 from src.models.models import SearchEvaluationModel
+import json
 
 
 async def report_generator(
@@ -43,6 +44,14 @@ async def report_generator(
 
     model = init_chat_model("gpt-5", temperature=0.0)
     response = await model.ainvoke([HumanMessage(content=report_prompt)])
+
+    final_path = os.path.join(os.getcwd(), "final_state.txt")
+    try:
+        with open(final_path, "w", encoding="utf-8") as fh:
+            json.dump(state, fh, indent=2, default=str)
+        print(f"Wrote final state to {final_path}")
+    except Exception as e:
+        print("Failed to write final state:", e)
 
     return Command(
         goto=END,

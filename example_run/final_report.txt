@@ -1,0 +1,250 @@
+FINAL REPORT: Report: US Automotive Brands, Current Model Rosters, MSRP Coverage, and Ranking Feasibility
+
+Objective
+- Identify all automotive marques selling new vehicles in the United States.
+- Compile each brand’s distinct model names for the most recent model year sold in the US (cars, SUVs/crossovers, trucks, vans; do not split by trims).
+- Collect manufacturer-published base MSRPs (USD) for each model; exclude models without a published MSRP (e.g., ultra-limited/quote-only).
+- Compute average MSRP per brand and rank brands from highest to lowest.
+- Provide citations for sources used.
+
+What was accomplished vs. what could not be completed
+- Completed:
+  - A comprehensive brand list (Step 1).
+  - Brand-by-brand model rosters compiled (Step 2).
+  - A first pass of exclusions for models lacking published MSRPs or not in current retail scope (Step 4).
+  - Gathered a small set of example MSRPs from reputable sources (Step 3), but not enough to compute reliable brand averages.
+- Not completed:
+  - Full MSRP coverage for each model across all brands (Step 3) could not be obtained from the provided research. As a result, brand-average MSRP calculations and ranking (Steps 5–6) could not be completed with acceptable data quality.
+- Key reason:
+  - The research dataset does not contain manufacturer links or a comprehensive MSRP table. The few MSRPs captured are selective and mix sources; many models still lack verified MSRPs.
+
+Step 1: Marques selling new vehicles in the US (working list)
+Ford; Lincoln; Buick; Cadillac; Chevrolet; GMC; Lucid; Rivian; Tesla; Aston Martin; Ineos; Jaguar; Land Rover; Lotus; McLaren; Alfa Romeo; Chrysler; Dodge; Fiat; Jeep; Maserati; Ram; BMW; Mini; Rolls-Royce; Mercedes-Benz; Audi; Bentley; Lamborghini; Porsche; Volkswagen; Ferrari; Acura; Honda; Mazda; Infiniti; Mitsubishi; Nissan; Lexus; Toyota; Subaru; Genesis; Hyundai; Kia; Polestar; Volvo; VinFast
+
+Step 2 and Step 4 combined: Working model rosters by brand with exclusions applied
+Notes:
+- Distinct model names are treated as distinct entries (hybrids/PHEVs/EVs appear if named as separate models).
+- The lists reflect the research dataset as-is. Several entries likely need validation for market status and naming consistency for the current model year.
+
+Ford
+- Models: Bronco; Bronco Sport; Edge; Escape; Escape Hybrid; Escape Plug-In Hybrid; Expedition; Explorer; F-150; F-150 Lightning; F-250 Super Duty; Maverick; Mustang; Mustang Mach-E; Ranger
+
+Lincoln
+- Models: Aviator; Corsair; Nautilus; Navigator
+
+Buick
+- Models: Enclave; Encore GX; Envision; Envista
+
+Cadillac
+- Models: CT4; CT4-V; CT4-V Blackwing; CT5; CT5-V; CT5-V Blackwing; Escalade; Escalade IQ; Escalade IQL; Lyriq; Optiq; Vistiq; XT4; XT5; XT6
+
+Chevrolet
+- Models: Blazer; Blazer EV; Colorado; Corvette; Equinox; Equinox EV; Malibu; Silverado 1500; Silverado 2500HD; Silverado EV; Suburban; Tahoe; Trailblazer; Traverse; Trax
+
+GMC
+- Models: Acadia; Canyon; Hummer EV Pickup; Hummer EV SUV; Sierra 1500; Sierra 2500HD; Sierra EV; Terrain; Yukon
+
+Lucid
+- Models: Air; Gravity
+
+Rivian
+- Models: R1S; R1T
+
+Tesla
+- Models: Model 3; Model S; Model X; Model Y; Cybertruck
+
+Aston Martin
+- Models: Vantage; DB12; Vanquish; DBX
+- Excluded: Valhalla (ultra-limited/quote-only); Valkyrie (ultra-limited/quote-only)
+
+Ineos
+- Models: Grenadier Station Wagon
+- Excluded: Grenadier Quartermaster (treated as specialty/variable pricing) 
+
+Jaguar
+- Models: E-Pace; F-Pace; I-Pace; XF
+- Excluded: F-Type (final MY 2024; no 2025 MSRP)
+
+Land Rover
+- Models: Defender; Discovery; Discovery Sport; Range Rover; Range Rover Evoque; Range Rover Sport; Range Rover Velar
+
+Lotus
+- Models: Eletre; Emira; Emeya
+- Excluded: Evija (hypercar/quote-only); Type 66 (collector/limited); Emira GT4 (track-only)
+
+McLaren
+- Models: GTS; 750S; 750S Spider; New Artura; New Artura Spider
+
+Alfa Romeo
+- Models: Giulia; Giulia Quadrifoglio; Stelvio; Stelvio Quadrifoglio; Tonale
+
+Chrysler
+- Models: Pacifica; Pacifica Hybrid; Voyager
+
+Dodge
+- Models: Charger; Charger Daytona; Durango; Hornet; Hornet Plug-In Hybrid
+
+Fiat
+- Models: 500e
+
+Jeep
+- Models: Cherokee; Compass; Gladiator; Grand Cherokee; Grand Cherokee 4xe; Grand Cherokee L; Grand Wagoneer; Wagoneer; Wrangler; Wrangler 4xe
+
+Maserati
+- Models: Ghibli; GranCabrio; GranTurismo; Grecale; Grecale Folgore; Levante; MC20; MC20 Cielo; Quattroporte
+- Excluded: GT2 Stradale (race-derived/limited)
+
+Ram
+- Models: 1500; 2500
+
+BMW
+- Models: 2 Series; 3 Series; 4 Series; 5 Series; 7 Series; 8 Series; i4; i5; i7; iX; X1; X2; X3; X4; X5; X6; X7; Z4
+
+Mini
+- Models: Cooper; Countryman; Countryman EV; Electric Hardtop
+
+Rolls-Royce
+- Models: Phantom; Phantom Extended; Spectre; Ghost Series II; Ghost Extended Series II; Cullinan Series II; Black Badge
+
+Mercedes-Benz
+- Models: C-Class; CLA Class; CLE Class; E-Class; EQB; EQE Sedan; EQE SUV; EQS Sedan; EQS SUV; G 63; G-Class; G-Class EV; GLA Class; GLB Class; GLC Plug-In Hybrid; GLC Class; GLE 53; GLE Plug-In Hybrid; GLE Class; GLS Class; GT; S-Class; SL Class
+
+Audi
+- Models: A3; A4; A4 Allroad; A5; A6; A6 Allroad; A6 e-tron; A7; A8; e-tron GT; Q3; Q4 e-tron; Q5; Q6 e-tron; Q7; Q8; Q8 e-tron; RS 3; RS 5; RS 7; RS e-tron GT; RS Q8; S3; S4; S5; S6; S7; S8; SQ5; SQ7; SQ8
+
+Bentley
+- Models: Bentayga; Bentayga Extended Wheelbase; Flying Spur; Continental GT; Continental GT Convertible
+- Excluded: Mulliner bespoke commissions (no standard MSRP)
+
+Lamborghini
+- Models: Huracan; Revuelto; Urus
+- Excluded: Temerario (concept/limited/preview; no standard MSRP)
+
+Porsche
+- Models: 911; Boxster; Cayenne; Cayenne Hybrid; Cayman; Macan; Macan EV; Panamera; Taycan
+
+Volkswagen
+- Models: Atlas; ID.4; ID. Buzz; Golf R; GTI; Jetta; Taos; Tiguan
+
+Ferrari
+- Models: SF90 Stradale; SF90 Spider; 296 GTB; 296 GTS; Purosangue; Roma; Roma Spider
+- Excluded: 12Cilindri; 12Cilindri Spider (treated as specialty/lacking clear published MSRP in research)
+
+Acura
+- Models: ADX; Integra; Integra Type S; MDX; RDX; TLX; TLX Type S; ZDX
+
+Honda
+- Models: Accord; Accord Hybrid; Civic; Civic Hybrid; Civic Type R; CR-V; CR-V Hybrid; HR-V; Odyssey; Passport; Pilot; Prelude; Prologue; Ridgeline
+  - Note: Prelude appears as 2026 concept/announced; verify current retail status before inclusion.
+
+Mazda
+- Models: CX-30; CX-5; CX-50; CX-50 Hybrid; CX-70; CX-70 PHEV; CX-90; CX-90 PHEV; Mazda3; MX-5 Miata
+
+Infiniti
+- Models: Q50; QX50; QX55; QX60; QX80
+
+Mitsubishi
+- Models: Eclipse Cross; Outlander; Outlander Plug-In Hybrid; Outlander Sport
+
+Nissan
+- Models: Altima; Ariya; Armada; Frontier; GT-R; Kicks; Leaf; Murano; Pathfinder; Rogue; Sentra; Titan; Versa; Z
+
+Lexus
+- Models: ES; ES Hybrid; GX; IS; LC; LS; LX; NX; NX Hybrid; NX Plug-In Hybrid; RC; RX; RX Hybrid; RX Plug-In Hybrid; RZ; TX; TX Hybrid; TX Plug-In Hybrid; UX Hybrid
+
+Toyota
+- Models: 4Runner; bZ4X; Camry; Corolla; Corolla Hybrid; Corolla Cross; Corolla Cross Hybrid; Crown; Crown Signia; GR86; GR Corolla; Supra; Grand Highlander; Grand Highlander Hybrid; Highlander; Highlander Hybrid; Land Cruiser; Prius; Prius Plug-In Hybrid; RAV4; RAV4 Hybrid; RAV4 Plug-In Hybrid; Sequoia; Sienna; Tacoma; Tundra
+  - Note: Some naming in the research differs from US market naming (e.g., Prius Plug-In Hybrid is marketed as Prius Prime in the US).
+
+Subaru
+- Models: Ascent; BRZ; Crosstrek; Crosstrek Hybrid; Forester; Forester Hybrid; Impreza; Legacy; Outback; Solterra; Trailseeker; Uncharted; WRX
+  - Note: Several entries (Forester Hybrid, Trailseeker, Uncharted) need validation for US retail status.
+
+Genesis
+- Models: G70; G80; Electrified G80; G90; GV60; GV70; Electrified GV70; GV80
+
+Hyundai
+- Models: Elantra; Elantra Hybrid; Elantra N; Ioniq 5; Ioniq 5 N; Ioniq 6; Ioniq 9; Kona; Kona Electric; Palisade; Santa Cruz; Santa Fe; Santa Fe Hybrid; Sonata; Sonata Hybrid; Tucson; Tucson Hybrid; Tucson Plug-In Hybrid; Venue
+
+Kia
+- Models: Carnival; Carnival Hybrid; EV3; EV4; EV6; EV9; K4; K5; Niro; Niro Plug-In Hybrid; Niro EV; Seltos; Sorento; Sorento Hybrid; Sorento Plug-In Hybrid; Soul; Sportage; Sportage Hybrid; Sportage Plug-In Hybrid; Telluride
+
+Polestar
+- Models: 2; 3; 4
+
+Volvo
+- Models: C40 Recharge; EX30; EX40; ES90; EX90; S60; S60 Plug-In Hybrid; S90; S90 Plug-In Hybrid; V60; V90; XC40; XC60; XC60 Plug-in Hybrid; XC90; XC90 Plug-In Hybrid
+
+VinFast
+- Models: VF6; VF7; VF8; VF9
+
+Step 3: MSRP findings (partial) and sources
+The research did not capture a complete set of MSRPs. Below are examples found in reputable sources; access dates provided. Note that different sources may or may not include destination charges; do not mix these with manufacturer MSRP tables without standardizing.
+
+CarEdge (Aug 6, 2024; accessed Nov 18, 2025)
+- 2025 Cadillac CT5 — Base MSRP: $48,990
+- 2025 Toyota GR Supra — Base MSRP: $57,345
+- 2025 MINI Cooper — Base MSRP: $29,945
+- 2025 Chevrolet Equinox — Base MSRP: $31,080
+- 2025 Infiniti QX80 — Base MSRP: $84,485
+- 2025 Lincoln Aviator — Base MSRP: $60,275
+- 2025 Subaru Forester — Base MSRP: $31,090
+- 2025 Kia Carnival — Base MSRP: $37,895
+- 2025 Ford Explorer — Base MSRP: $41,350
+Source: https://caredge.com/guides/2025-car-prices-biggest-msrp-increases (accessed Nov 18, 2025)
+
+U.S. News & World Report (Jul 3, 2025; accessed Nov 18, 2025)
+- 2025 Tesla Model 3 — $42,490
+- 2025 GMC Sierra EV — $89,900
+- 2025 Lucid Air — $69,900
+- 2025 Chrysler Pacifica — $42,450
+- 2025 Chrysler Pacifica Hybrid — $51,055
+- 2025 Chevrolet Corvette — $68,300
+- 2025 Ram 1500 — $40,275
+- 2025 Jeep Grand Cherokee L — $39,035
+- 2025 Chevrolet Equinox EV — $33,600
+- 2025 Jeep Wagoneer — $59,945
+- 2025 Rivian R1S — $75,900
+- 2025 Rivian R1T — $69,900
+- 2025 Ford F-150 Lightning — $49,780
+Source: https://cars.usnews.com/cars-trucks/advice/best-american-cars-2025 (accessed Nov 18, 2025)
+
+Important caveats:
+- These are not exhaustive and may include or exclude destination fees depending on the source’s convention. Manufacturer pages should be used to standardize base MSRP + destination.
+- Many brands remain without any MSRP entries in the research dataset. Without full coverage, averages will be skewed.
+
+Step 5 and Step 6: Average MSRP computations and ranking
+- Not executed due to insufficient MSRP coverage.
+- Any averages computed from the sparse sample above would be misleading, because:
+  - Too few models per brand have verified current MSRPs.
+  - Coverage mixes sources with potentially different inclusion of destination fees.
+  - Several model rosters include entries that likely require status verification (e.g., concept, discontinued, future MY, or rename issues), which would distort averages.
+
+What is needed to complete Steps 3–6
+- For every retained model per brand:
+  - Visit the US-market manufacturer website, navigate to the model’s “Build & Price” or “Specifications” page to capture the official base (starting) MSRP for the current model year, including whether destination is included. Save URLs and access dates.
+  - If the manufacturer does not publish a clear base MSRP, consult a secondary reputable source (e.g., manufacturer press releases, Monroney samples, U.S. News, Edmunds, KBB) and record that source and access date.
+  - If no MSRP can be verified, exclude the model and document the reason (ultra-limited, order-only, race-only, fleet-only, discontinued).
+- Standardize all MSRPs to include destination for apples-to-apples comparisons or explicitly exclude destination across the board; do not mix conventions.
+- Compute average MSRP per brand as the arithmetic mean of included model base MSRPs.
+- Rank brands from highest to lowest average MSRP and report:
+  - Brand name, computed average MSRP (USD), number of models included, and citations for each model’s MSRP source.
+
+Limitations and data quality flags observed in the model roster
+- Potentially non-current or non-US models present (examples: Honda Prelude as a near-future model; Subaru Forester Hybrid and other entries requiring US-specific confirmation; Toyota “Prius Plug-In Hybrid” naming vs Prius Prime).
+- Specialty variants and ultra-limited models largely excluded already, but a second pass validation is recommended, especially for exotic makes (Ferrari, Lamborghini, McLaren, Aston Martin, Lotus) and bespoke programs (Bentley Mulliner, Rolls-Royce commissions).
+- Some brands may have model-year transitions or renamed lines (e.g., Toyota bZ line) that require current-year verification at time of MSRP capture.
+
+Actionable next steps
+1) Validate the retained model lists brand-by-brand against manufacturer US sites for the current model year on sale.
+2) Capture MSRP for each retained model directly from manufacturer sites; where absent, use a secondary reputable source and note it.
+3) Standardize MSRP treatment (destination included or excluded).
+4) Re-run exclusions for any models without a published MSRP after validation.
+5) Compute averages and produce the ranked list with full citations.
+
+Confidence estimate
+- Overall confidence: Low to moderate (about 0.35).
+- Rationale: The brand list is broadly correct, but the model rosters likely contain inaccuracies for the current model year, and MSRP coverage is incomplete. Because brand averages and rankings require full MSRP coverage and consistent inclusion/exclusion rules, the current dataset is insufficient to produce reliable averages or rankings without further data collection.
+
+Appendix: Additional reference (context, not used for MSRP)
+- Visual Capitalist (Aug 12, 2025) best-selling models H1 2025, from KBB/Cox data: https://www.visualcapitalist.com/best-selling-cars-us-h1-2025/ (accessed Nov 18, 2025). This provides sales context but not official MSRPs.

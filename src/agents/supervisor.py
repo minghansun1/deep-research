@@ -126,7 +126,7 @@ async def search_worker(
         rewritten_step = rewritten_step[:397] + "..."
 
     print(f"Searching for step: {rewritten_step}")
-    response = client.search(rewritten_step, max_results=1)
+    response = client.search(rewritten_step, max_results=3)
     urls = []
     best_rating = 0
     best_content = ""
